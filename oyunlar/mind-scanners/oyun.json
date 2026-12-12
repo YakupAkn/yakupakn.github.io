@@ -31,7 +31,6 @@
     ],
     "notlar": [
         "Kurulum paketi Mind Scanners v1.0.4 için hazırlandı.",
-        "`system_sheet.csv` kaynak çeviri tablosudur; doğrudan oyuna kopyalanmaz. Uygulanmış hâli zip içindeki `resources.assets` ve `level1` dosyalarıdır.",
         "Tabloda boş veya İngilizce bırakılmış satır yok; 4.252 satırda Türkçe karakter bulunuyor."
     ],
     "istatistikler": [

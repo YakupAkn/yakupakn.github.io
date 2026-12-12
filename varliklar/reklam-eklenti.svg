@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="ebaslik">
+  <title id="ebaslik">Chrome veya Edge'de reklam engelleyici eklentisini kapatma</title>
+  <rect width="640" height="360" rx="14" fill="#171a20"/>
+  <rect x="1" y="1" width="638" height="358" rx="14" fill="none" stroke="#2b323c"/>
+
+  <!-- Pencere çubuğu -->
+  <rect x="24" y="26" width="592" height="44" rx="9" fill="#0e1116" stroke="#232932"/>
+  <circle cx="48" cy="48" r="5" fill="#3a424e"/>
+  <circle cx="64" cy="48" r="5" fill="#3a424e"/>
+  <circle cx="80" cy="48" r="5" fill="#3a424e"/>
+  <rect x="104" y="36" width="292" height="24" rx="6" fill="#1e232b" stroke="#2b323c"/>
+  <text x="118" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#8f97a4">yakupakn.github.io</text>
+
+  <!-- Vurgulanan yapboz (eklenti) düğmesi -->
+  <circle cx="500" cy="48" r="17" fill="#f2b544" fill-opacity="0.16" stroke="#f2b544" stroke-width="2"/>
+  <path d="M500 38 a3 3 0 0 1 3 3 v2 h3 a2 2 0 0 1 0 4 h-1 v6 a2 2 0 0 1 -2 2 h-6 v-2 a3 3 0 0 0 -6 0 v2 h-6 a2 2 0 0 1 -2 -2 v-6 h2 a3 3 0 0 0 0 -6 h-2 v-3 a2 2 0 0 1 2 -2 h6 v-2 a3 3 0 0 1 3 -3 z" fill="#f2b544"/>
+
+  <!-- Eklenti menüsü -->
+  <rect x="360" y="72" width="256" height="104" rx="10" fill="#1c2028" stroke="#333a45"/>
+  <text x="376" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#f7f8fb">Eklentiler</text>
+
+  <!-- uBlock Origin satırı -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="376" y="106" width="224" height="26" rx="6" fill="#14171c"/>
+    <text x="386" y="124" font-size="12" fill="#dee2e9">uBlock Origin</text>
+    <rect x="532" y="112" width="34" height="15" rx="7.5" fill="#3a424e"/>
+    <circle cx="539" cy="119.5" r="5.5" fill="#c2c9d4"/>
+    <text x="566" y="124" font-size="10" fill="#8f97a4">kapalı</text>
+
+    <rect x="376" y="140" width="224" height="26" rx="6" fill="#14171c"/>
+    <text x="386" y="158" font-size="12" fill="#dee2e9">AdBlock</text>
+    <rect x="532" y="146" width="34" height="15" rx="7.5" fill="#3a424e"/>
+    <circle cx="539" cy="153.5" r="5.5" fill="#c2c9d4"/>
+    <text x="566" y="158" font-size="10" fill="#8f97a4">kapalı</text>
+  </g>
+
+  <!-- Adım paneli -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="24" y="198" width="592" height="130" rx="12" fill="#14171c" stroke="#262c35"/>
+
+    <circle cx="60" cy="232" r="13" fill="#f2b544" fill-opacity="0.16" stroke="#f2b544"/>
+    <text x="60" y="237" font-size="13" font-weight="700" fill="#ffe3ae" text-anchor="middle">1</text>
+    <text x="84" y="237" font-size="14" fill="#b4bac5">Adres çubuğunun yanındaki yapboz simgesine tıkla.</text>
+
+    <circle cx="60" cy="270" r="13" fill="#f2b544" fill-opacity="0.16" stroke="#f2b544"/>
+    <text x="60" y="275" font-size="13" font-weight="700" fill="#ffe3ae" text-anchor="middle">2</text>
+    <text x="84" y="275" font-size="14" fill="#b4bac5">Reklam engelleyicinin (uBlock Origin, AdBlock) yanındaki düğmeyi kapat.</text>
+
+    <circle cx="60" cy="308" r="13" fill="#f2b544" fill-opacity="0.16" stroke="#f2b544"/>
+    <text x="60" y="313" font-size="13" font-weight="700" fill="#ffe3ae" text-anchor="middle">3</text>
+    <text x="84" y="313" font-size="14" fill="#b4bac5">Bu site için izin ver / sayfayı yenile.</text>
+  </g>
+</svg>

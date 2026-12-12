@@ -1015,63 +1015,6 @@ def check_reduced_motion(browser, problems):
         page.close()
 
 
-def check_reklam_uyari(browser, problems):
-    """Reklam engelleyici uyarısı: zorla açılır, kapanır, adımlar ve görseller yüklenir."""
-    page = browser.new_page(viewport={"width": 1024, "height": 900})
-    try:
-        page.add_init_script("window.__YAMALIK_REKLAM_ZORLA = true;")
-        page.goto(BASE + "/index.html", wait_until="networkidle")
-        page.wait_for_timeout(500)
-        bilgi = page.evaluate(
-            """() => {
-                const k = document.querySelector('.reklam-uyari');
-                return { var: !!k, gizli: k ? k.hidden : true,
-                         rol: k ? k.getAttribute('role') : '',
-                         baslik: document.getElementById('reklam-uyari-baslik') ? 1 : 0 };
-            }"""
-        )
-        if not bilgi["var"] or bilgi["gizli"]:
-            problems.append("reklam uyarısı: zorla açılmadı")
-        elif bilgi["rol"] != "dialog" or not bilgi["baslik"]:
-            problems.append("reklam uyarısı: dialog/başlık eksik")
-        if bilgi["var"]:
-            page.click(".reklam-uyari button.btn-ghost")
-            page.wait_for_timeout(1100)
-            adimlar = page.evaluate(
-                """() => {
-                    const a = document.querySelector('.reklam-uyari-adimlar');
-                    const imgs = [...document.querySelectorAll('.reklam-uyari-rehber img')];
-                    return { acik: a ? !a.hidden : false,
-                             gorsel: imgs.length,
-                             yuklu: imgs.filter(i => i.naturalWidth > 0).length,
-                             tasma: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth) - document.documentElement.clientWidth };
-                }"""
-            )
-            if not adimlar["acik"]:
-                problems.append("reklam uyarısı: adımlar açılmadı")
-            if adimlar["gorsel"] < 2 or adimlar["yuklu"] < 2:
-                problems.append("reklam uyarısı: rehber görselleri yüklenmedi (%d/%d)" % (adimlar["yuklu"], adimlar["gorsel"]))
-            if adimlar["tasma"] > 1:
-                problems.append("reklam uyarısı: yatay taşma %dpx" % adimlar["tasma"])
-            page.click(".reklam-uyari-kapat")
-            page.wait_for_timeout(200)
-            kapandi = page.evaluate("() => { const k=document.querySelector('.reklam-uyari'); return k ? k.hidden : true; }")
-            if not kapandi:
-                problems.append("reklam uyarısı: kapat düğmesi çalışmadı")
-            # Kapatıldıktan sonra normal sayfada tekrar açılmamalı (ayrı sayfa, zorlama yok).
-            page2 = browser.new_page(viewport={"width": 1024, "height": 900})
-            try:
-                page2.goto(BASE + "/index.html", wait_until="networkidle")
-                page2.wait_for_timeout(700)
-                tekrar = page2.evaluate("() => { const k=document.querySelector('.reklam-uyari'); return k ? !k.hidden : false; }")
-                if tekrar:
-                    problems.append("reklam uyarısı: hatırlanmadı, tekrar açıldı")
-            finally:
-                page2.close()
-    finally:
-        page.close()
-
-
 def check_404(browser, problems):
     """Bilinmeyen yol gerçek 404 durumu ve yardımcı 404 sayfası döndürmeli."""
     yol = "/olmayan-sayfa-kontrol"
@@ -1560,7 +1503,6 @@ def run(shots=None, update_baseline=False):
             check_gallery(browser, problems)
             check_nojs(browser, problems)
             check_404(browser, problems)
-            check_reklam_uyari(browser, problems)
             check_search(browser, problems)
             check_keyboard(browser, problems)
             check_a11y(browser, problems)

@@ -1,0 +1,187 @@
+  /* ---------- Reklam engelleyici uyarısı ---------- */
+  const REKLAM_ANAHTAR = 'yamalik-reklam-uyari';
+  const REKLAM_SURESI = 14 * 24 * 60 * 60 * 1000; // 14 gün
+
+  function reklamEngelliMi() {
+    return new Promise(function (resolve) {
+      const bait = el('div', 'adsbox ad-banner ad-placement pub_300x250');
+      bait.setAttribute('aria-hidden', 'true');
+      bait.style.cssText = 'position:absolute;left:-9999px;top:-9999px;width:300px;height:250px;';
+      document.body.appendChild(bait);
+      window.setTimeout(function () {
+        const stil = window.getComputedStyle(bait);
+        const gizli = bait.offsetHeight === 0 ||
+          bait.clientHeight === 0 ||
+          stil.display === 'none' ||
+          stil.visibility === 'hidden';
+        bait.remove();
+        resolve(gizli);
+      }, 400);
+    });
+  }
+
+  function reklamUyarisiGosterildiMi() {
+    try {
+      const zaman = Number(window.localStorage.getItem(REKLAM_ANAHTAR) || 0);
+      return zaman > 0 && (Date.now() - zaman) < REKLAM_SURESI;
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function reklamUyarisiniHatirla() {
+    try { window.localStorage.setItem(REKLAM_ANAHTAR, String(Date.now())); } catch (error) { /* yoksay */ }
+  }
+
+  function reklamUyarisiKur() {
+    let aktifOdak = null;
+    const zorla = window.__YAMALIK_REKLAM_ZORLA === true;
+
+    const katman = el('div', 'reklam-uyari');
+    katman.setAttribute('role', 'dialog');
+    katman.setAttribute('aria-modal', 'true');
+    katman.setAttribute('aria-labelledby', 'reklam-uyari-baslik');
+    katman.hidden = true;
+
+    const kutu = el('div', 'reklam-uyari-kutu');
+    const ust = el('div', 'reklam-uyari-ust');
+
+    const ikon = el('span', 'reklam-uyari-ikon');
+    ikon.setAttribute('aria-hidden', 'true');
+    ikon.innerHTML = '<svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 8v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="16.6" r="1.1" fill="currentColor"/></svg>';
+
+    const metin = el('div');
+    const baslik = el('h2', null, 'Reklam engelleyici fark ettik');
+    baslik.id = 'reklam-uyari-baslik';
+    const aciklama = el('p', null, 'Yamalık ücretsiz; sunucu ve yama giderleri reklamlarla karşılanıyor. Reklam engelleyicin siteyi desteklememizi zorlaştırıyor. Dilersen bu site için kapatabilirsin.');
+    metin.appendChild(baslik);
+    metin.appendChild(aciklama);
+
+    const kapat = el('button', 'reklam-uyari-kapat', '×');
+    kapat.type = 'button';
+    kapat.setAttribute('aria-label', 'Uyarıyı kapat');
+
+    ust.appendChild(ikon);
+    ust.appendChild(metin);
+    ust.appendChild(kapat);
+
+    const eylemler = el('div', 'reklam-uyari-actions');
+    const anladim = el('button', 'btn btn-primary', 'Anladım, devam et');
+    anladim.type = 'button';
+    const nasil = el('button', 'btn btn-ghost', 'Nasıl kapatırım?');
+    nasil.type = 'button';
+    eylemler.appendChild(anladim);
+    eylemler.appendChild(nasil);
+
+    const adimlar = el('div', 'reklam-uyari-adimlar');
+    adimlar.hidden = true;
+    adimlar.appendChild(el('p', null, 'Aşağıdaki adımlar en yaygın iki durumu gösteriyor. Kapatıktan sonra sayfayı yenilemen yeterli.'));
+
+    const rehber = el('div', 'reklam-uyari-rehber');
+
+    function rehberKarti(gorsel, alt, baslikMetni, aciklamaMetni) {
+      const fig = el('figure');
+      const img = el('img');
+      img.src = kok() + 'varliklar/' + gorsel;
+      img.alt = alt;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.width = 640;
+      img.height = 360;
+      const figcap = el('figcaption');
+      figcap.appendChild(el('strong', null, baslikMetni));
+      figcap.appendChild(document.createTextNode(' ' + aciklamaMetni));
+      fig.appendChild(img);
+      fig.appendChild(figcap);
+      return fig;
+    }
+
+    rehber.appendChild(rehberKarti(
+      'reklam-brave.svg',
+      'Brave tarayıcısında adres çubuğundaki kalkan simgesi ve kapatma adımları',
+      'Brave:',
+      'Adres çubuğunun sağındaki aslan/kalkan simgesine tıkla, “Kalkanlar” anahtarını kapat ve sayfayı yenile.'
+    ));
+    rehber.appendChild(rehberKarti(
+      'reklam-eklenti.svg',
+      'Chrome veya Edge üzerinde uBlock Origin ve AdBlock eklentilerini kapatma',
+      'Chrome / Edge eklentileri:',
+      'Yapboz simgesine tıkla, uBlock Origin veya AdBlock yanındaki düğmeyi kapat; bu site için izin ver ve sayfayı yenile.'
+    ));
+
+    adimlar.appendChild(rehber);
+    const not = el('p', 'reklam-uyari-not');
+    not.appendChild(document.createTextNode('Reklam engelleyicini tamamen kaldırmak istemiyorsan bu site için istisna ekleyebilirsin. Sorular için '));
+    const destekLink = el('a', null, 'destek sayfasına');
+    destekLink.href = kok() + 'destek.html';
+    not.appendChild(destekLink);
+    not.appendChild(document.createTextNode(' göz at.'));
+    adimlar.appendChild(not);
+
+    kutu.appendChild(ust);
+    kutu.appendChild(eylemler);
+    kutu.appendChild(adimlar);
+    katman.appendChild(kutu);
+
+    function odagiTut(event) {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        kapatUyari();
+        return;
+      }
+      if (event.key !== 'Tab') return;
+      const odaklanabilir = kutu.querySelectorAll('button, a[href]');
+      if (!odaklanabilir.length) return;
+      const ilk = odaklanabilir[0];
+      const son = odaklanabilir[odaklanabilir.length - 1];
+      if (event.shiftKey && document.activeElement === ilk) {
+        event.preventDefault();
+        son.focus();
+      } else if (!event.shiftKey && document.activeElement === son) {
+        event.preventDefault();
+        ilk.focus();
+      }
+    }
+
+    function kapatUyari(hatirla) {
+      if (hatirla !== false) reklamUyarisiniHatirla();
+      katman.hidden = true;
+      document.documentElement.classList.remove('boyun-kilit');
+      document.removeEventListener('keydown', odagiTut, true);
+      if (aktifOdak && aktifOdak.focus) {
+        try { aktifOdak.focus(); } catch (error) { /* yoksay */ }
+      }
+    }
+
+    kapat.addEventListener('click', function () { kapatUyari(); });
+    anladim.addEventListener('click', function () { kapatUyari(); });
+    katman.addEventListener('click', function (event) {
+      if (event.target === katman) kapatUyari();
+    });
+    nasil.addEventListener('click', function () {
+      const acik = !adimlar.hidden;
+      adimlar.hidden = acik;
+      nasil.textContent = acik ? 'Nasıl kapatırım?' : 'Adımları gizle';
+      nasil.setAttribute('aria-expanded', String(!acik));
+      if (!acik) adimlar.scrollIntoView({ block: 'nearest', behavior: kaydirmaDavranisi() });
+    });
+    nasil.setAttribute('aria-expanded', 'false');
+
+    function ac() {
+      if (!katman.isConnected) document.body.appendChild(katman);
+      aktifOdak = document.activeElement;
+      katman.hidden = false;
+      document.documentElement.classList.add('boyun-kilit');
+      document.addEventListener('keydown', odagiTut, true);
+      anladim.focus();
+    }
+
+    if (zorla) {
+      ac();
+      return;
+    }
+    if (reklamUyarisiGosterildiMi()) return;
+    reklamEngelliMi().then(function (engelli) {
+      if (engelli) ac();
+    });
+  }

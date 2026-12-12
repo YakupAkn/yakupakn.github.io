@@ -229,7 +229,7 @@ değiştirilmez.
 Yama dosyaları depoda tutulmaz. Her sürüm bir GitHub Release olarak yayınlanır:
 
 - `scp-cb-v1.1.0` — `SCP-CB-Turkce-Yama.zip`, `SCP_Turkce_Gorseller_v2.zip`
-- `mind-scanners-v1.0.0` — `Mind-Scanners-Turkce-Yama.zip`, `system_sheet.csv`
+- `mind-scanners-v1.0.0` — `Mind-Scanners-Turkce-Yama.zip`
 
 `oyun.json` içindeki `hariciYamalar` alanı dosya adını indirme adresine ve
 SHA-256 özetine bağlar:

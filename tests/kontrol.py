@@ -1215,7 +1215,7 @@ def check_related(problems):
 
 def check_seo(problems):
     """Her sayfada benzersiz title/açıklama, doğru canonical, og:site_name ve favicon."""
-    site = "https://yakupakn.github.io/yamalik/"
+    site = "https://yakupakn.github.io/"
     skip = {"404.html", "googledaf95a807b2cc74f.html"}
     pages_ = []
     for path in sorted(ROOT.glob("*.html")):
@@ -1303,7 +1303,7 @@ def check_seo(problems):
 
 def check_sitemap(problems):
     """sitemap.xml yalnızca gerçek, canonical ve dizine açık sayfaları içermeli."""
-    site = "https://yakupakn.github.io/yamalik/"
+    site = "https://yakupakn.github.io/"
     sitemap = ROOT / "sitemap.xml"
     if not sitemap.is_file():
         problems.append("sitemap.xml yok")

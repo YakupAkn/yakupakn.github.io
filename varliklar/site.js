@@ -1954,7 +1954,7 @@
     try {
       data = await getJSON(DATA_URL);
     } catch (error) {
-      // Fallback for local previews where the site does not live under /yamalik/.
+      // Sayfa kök dışındaki bir yol için sunulduysa göreli veri yoluyla dene.
       try {
         KOK_OVERRIDE = '';
         data = await getJSON('veriler/oyunlar.json');

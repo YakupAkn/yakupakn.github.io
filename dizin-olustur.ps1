@@ -21,7 +21,7 @@ $templateDir = Join-Path $root 'sablonlar'
 $imageExt = @('.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif')
 
 # Canonical site address. Change this when the domain changes.
-$siteUrl = 'https://yakupakn.github.io/yamalik'
+$siteUrl = 'https://yakupakn.github.io'
 
 function Get-InvariantSize([long]$bytes) {
     $ci = [Globalization.CultureInfo]::InvariantCulture

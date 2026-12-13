@@ -389,7 +389,7 @@ tamamlandı ve bunlar test altına alındı.
 
 - 28 HTML sayfasının (404 ve Google doğrulama dosyası hariç) title ve
   açıklaması tekil; canonical adresleri kendi sayfalarını gösteriyor
-  (`https://yakupakn.github.io/yamalik/...`). Üretilen sayfalarda bunlar
+  (`https://yakupakn.github.io/...`). Üretilen sayfalarda bunlar
   zaten `New-Page` üzerinden geliyordu.
 - `og:site_name` her sayfada "Yamalık"; ana sayfadaki `WebSite`
   JSON-LD `name` alanı da "Yamalık".

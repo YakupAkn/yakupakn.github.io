@@ -2,15 +2,15 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Yamalık Blog</title>
-    <link>https://yakupakn.github.io/yamalik/blog/</link>
+    <link>https://yakupakn.github.io/blog/</link>
     <description>Türkçe yama sürüm notları, kurulum rehberleri ve site haberleri.</description>
     <language>tr</language>
     <lastBuildDate>Sat, 12 Dec 2026 21:18:54 GMT</lastBuildDate>
-    <atom:link href="https://yakupakn.github.io/yamalik/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://yakupakn.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>SCP: Containment Breach Multiplayer Türkçe yaması yayında</title>
-      <link>https://yakupakn.github.io/yamalik/blog/scp-multiplayer-turkce-yama/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/scp-multiplayer-turkce-yama/</guid>
+      <link>https://yakupakn.github.io/blog/scp-multiplayer-turkce-yama/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/scp-multiplayer-turkce-yama/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Çok oyunculu SCP deneyimi için güvenli Türkçe yama hazır: 1.470 metin ve 46 belge görseli Türkçe. Menü ve HUD İngilizce kalıyor.</description>
       <category>SCP: Containment Breach Multiplayer</category>
@@ -20,8 +20,8 @@
     </item>
     <item>
       <title>Diğer siteler güvenli mi? Türkçe yama indirirken nelere dikkat etmeli?</title>
-      <link>https://yakupakn.github.io/yamalik/blog/diger-siteler-guvenli-mi/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/diger-siteler-guvenli-mi/</guid>
+      <link>https://yakupakn.github.io/blog/diger-siteler-guvenli-mi/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/diger-siteler-guvenli-mi/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Türkçe yama indireceğin sitenin güvenilir olup olmadığını anlamanın somut yolları: dosya doğrulaması, reklam ve yönlendirme davranışı, hesap zorunluluğu ve şeffaflık. İsim vermeden, kontrol edilebilir ölçütlerle anlatıyoruz.</description>
       <category>güvenlik</category>
@@ -31,8 +31,8 @@
     </item>
     <item>
       <title>Steam, Epic ve GOG&#39;da Türkçe yama kurulumu arasındaki farklar</title>
-      <link>https://yakupakn.github.io/yamalik/blog/steam-epic-gog-yama-farklari/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/steam-epic-gog-yama-farklari/</guid>
+      <link>https://yakupakn.github.io/blog/steam-epic-gog-yama-farklari/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/steam-epic-gog-yama-farklari/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Oyunu hangi mağazadan aldığın, yama kurulumunu ve güncelleme davranışını değiştirir. Üç mağaza için pratik farkları ve dikkat edilmesi gerekenleri anlatıyoruz.</description>
       <category>Steam</category>
@@ -42,8 +42,8 @@
     </item>
     <item>
       <title>Türkçe yama nasıl kurulur? Baştan sona kurulum rehberi</title>
-      <link>https://yakupakn.github.io/yamalik/blog/turkce-yama-nasil-kurulur/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/turkce-yama-nasil-kurulur/</guid>
+      <link>https://yakupakn.github.io/blog/turkce-yama-nasil-kurulur/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/turkce-yama-nasil-kurulur/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Oyun kapalı mı, yedek aldın mı, dosyalar nereye kopyalanır? Türkçe yama kurulumunu adım adım, oyun güncellemelerinde ne olacağını da anlatarak anlatıyoruz.</description>
       <category>kurulum</category>
@@ -52,8 +52,8 @@
     </item>
     <item>
       <title>Yamalık nedir? Türkçe yamalar nasıl hazırlanıyor?</title>
-      <link>https://yakupakn.github.io/yamalik/blog/yamalik-nedir/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/yamalik-nedir/</guid>
+      <link>https://yakupakn.github.io/blog/yamalik-nedir/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/yamalik-nedir/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Yamalık&#39;ın nasıl çalıştığını, yamaların hangi dosyaları değiştirdiğini, sürüm uyumluluğunu ve güvenlik yaklaşımını tek yazıda anlatıyoruz.</description>
       <category>Yamalık</category>
@@ -62,8 +62,8 @@
     </item>
     <item>
       <title>Türkçe yama neden çalışmıyor? 9 yaygın sebep ve çözümü</title>
-      <link>https://yakupakn.github.io/yamalik/blog/turkce-yama-neden-calismiyor/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/turkce-yama-neden-calismiyor/</guid>
+      <link>https://yakupakn.github.io/blog/turkce-yama-neden-calismiyor/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/turkce-yama-neden-calismiyor/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Yamayı kurdun ama metinler hâlâ İngilizce, oyun açılmıyor veya karakterler bozuk mu? En sık görülen sorunları ve tek tek çözümlerini listeliyoruz.</description>
       <category>sorun giderme</category>
@@ -72,8 +72,8 @@
     </item>
     <item>
       <title>Steam dosya bütünlüğünü doğrula Türkçe yamayı siler mi?</title>
-      <link>https://yakupakn.github.io/yamalik/blog/steam-dosya-dogrulama-yama/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/steam-dosya-dogrulama-yama/</guid>
+      <link>https://yakupakn.github.io/blog/steam-dosya-dogrulama-yama/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/steam-dosya-dogrulama-yama/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Steam&#39;de &quot;Dosya bütünlüğünü doğrula&quot; yaptığında Türkçe yama neden kaybolur, oyunu nasıl eski hâline döndürürsün ve yama kaybını nasıl önlersin?</description>
       <category>Steam</category>
@@ -82,8 +82,8 @@
     </item>
     <item>
       <title>Türkçe yama virüs mü? Antivirüs uyarıları ve dosya güvenliği</title>
-      <link>https://yakupakn.github.io/yamalik/blog/turkce-yama-virus-mu/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/turkce-yama-virus-mu/</guid>
+      <link>https://yakupakn.github.io/blog/turkce-yama-virus-mu/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/turkce-yama-virus-mu/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>Türkçe yama indirirken antivirüs uyarısı almak normal mi? Yama dosyalarının neden şüpheli göründüğünü, gerçek riski nasıl ayırt edeceğini ve SHA-256 ile doğrulamayı anlatıyoruz.</description>
       <category>güvenlik</category>
@@ -94,8 +94,8 @@
     </item>
     <item>
       <title>Windows Defender Türkçe yamayı engelliyor: nedenleri ve çözümü</title>
-      <link>https://yakupakn.github.io/yamalik/blog/windows-defender-turkce-yama-engeli/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/windows-defender-turkce-yama-engeli/</guid>
+      <link>https://yakupakn.github.io/blog/windows-defender-turkce-yama-engeli/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/windows-defender-turkce-yama-engeli/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>SmartScreen &quot;bilinmeyen yayıncı&quot; diyor, Defender zip dosyasını siliyor mu? Türkçe yamalarda görülen Windows uyarılarının nedenlerini ve güvenli çözüm yollarını anlatıyoruz.</description>
       <category>Windows Defender</category>
@@ -105,8 +105,8 @@
     </item>
     <item>
       <title>İndirdiğin Türkçe yamanın bozulmadığını SHA-256 ile doğrula</title>
-      <link>https://yakupakn.github.io/yamalik/blog/sha256-ile-turkce-yama-dogrulama/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/sha256-ile-turkce-yama-dogrulama/</guid>
+      <link>https://yakupakn.github.io/blog/sha256-ile-turkce-yama-dogrulama/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/sha256-ile-turkce-yama-dogrulama/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>SHA-256 nedir, yama dosyasında ne işe yarar ve Windows&#39;ta nasıl hesaplanır? Kopyala-yapıştır komutlarıyla adım adım doğrulama rehberi.</description>
       <category>SHA-256</category>
@@ -116,8 +116,8 @@
     </item>
     <item>
       <title>Mind Scanners Türkçe yama nasıl kurulur?</title>
-      <link>https://yakupakn.github.io/yamalik/blog/mind-scanners-kurulum/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/mind-scanners-kurulum/</guid>
+      <link>https://yakupakn.github.io/blog/mind-scanners-kurulum/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/mind-scanners-kurulum/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>v1.0.4 uyumlu kurulum paketi iki dosyadan oluşuyor: resources.assets ve level1. Adım adım kurulum rehberi.</description>
       <category>Mind Scanners</category>
@@ -126,8 +126,8 @@
     </item>
     <item>
       <title>SCP: Containment Breach belgeleri v2 yayında</title>
-      <link>https://yakupakn.github.io/yamalik/blog/scp-belgeler-v2/</link>
-      <guid isPermaLink="true">https://yakupakn.github.io/yamalik/blog/scp-belgeler-v2/</guid>
+      <link>https://yakupakn.github.io/blog/scp-belgeler-v2/</link>
+      <guid isPermaLink="true">https://yakupakn.github.io/blog/scp-belgeler-v2/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>Belge görselleri orijinal çözünürlüğe döndü. 42 görselin tamamı eksiksiz görünüyor ve dosya adlarında _tr eki yok.</description>
       <category>SCP: Containment Breach</category>

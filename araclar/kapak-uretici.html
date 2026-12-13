@@ -489,7 +489,7 @@ $("prev").onclick = () => { variant = Math.max(0, variant - 1); update(); };
 $("shuffle").onclick = () => { variant++; update(); };
 $("copy").onclick = async () => {
   const s = $("m-slug").textContent;
-  const tag = `<meta property="og:image" content="https://yakupakn.github.io/yamalik/blog/${s}/kapak.jpg">`;
+  const tag = `<meta property="og:image" content="https://yakupakn.github.io/blog/${s}/kapak.jpg">`;
   try { await navigator.clipboard.writeText(tag); $("copy").textContent = "Kopyalandı"; }
   catch { $("copy").textContent = tag; }
   setTimeout(() => $("copy").textContent = "og:image etiketini kopyala", 1800);

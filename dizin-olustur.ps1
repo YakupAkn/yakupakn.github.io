@@ -778,6 +778,7 @@ function Get-JsonLd([string]$name, [string]$desc, [string]$url, [string]$image, 
         'description' = $desc
         'url'         = $url
         'inLanguage'  = 'tr'
+        'isPartOf'    = [ordered]@{ '@id' = "$siteUrl/#website" }
     }
     if ($image) { $obj['primaryImageOfPage'] = $image }
     $graph = New-Object System.Collections.ArrayList
@@ -1450,11 +1451,13 @@ $siteGraph = [ordered]@{
     '@graph'   = @(
         [ordered]@{
             '@type'            = 'WebSite'
+            '@id'              = "$siteUrl/#website"
             'name'             = 'Yamalık'
             'alternateName'    = @('Yamalık Türkçe Yama', 'Yamalik', 'yamalık türkçe yama')
             'url'              = "$siteUrl/"
             'inLanguage'       = 'tr'
             'description'      = 'Yamalık, oyunlar için ücretsiz Türkçe yamalar sunan bağımsız bir arşivdir: kurulum rehberleri, sürüm notları, SHA-256 doğrulama ve doğrulanabilir indirme paketleri.'
+            'publisher'        = [ordered]@{ '@id' = "$siteUrl/#organization" }
             'potentialAction'  = [ordered]@{
                 '@type'       = 'SearchAction'
                 'target'      = [ordered]@{ '@type' = 'EntryPoint'; 'urlTemplate' = "$siteUrl/ara.html?q={search_term_string}" }
@@ -1463,6 +1466,7 @@ $siteGraph = [ordered]@{
         },
         [ordered]@{
             '@type' = 'Organization'
+            '@id'   = "$siteUrl/#organization"
             'name'  = 'Yamalık'
             'url'   = "$siteUrl/"
             'logo'  = [ordered]@{ '@type' = 'ImageObject'; 'url' = "$siteUrl/varliklar/ikon-512.png"; 'width' = 512; 'height' = 512 }
